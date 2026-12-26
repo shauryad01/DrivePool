@@ -1,2 +1,8 @@
 *.env
 *.conf
+.vs
+bin/
+obj/
+Uploads/
+appsettings.*.json
+!.gitignore
