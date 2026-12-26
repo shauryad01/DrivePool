@@ -8,6 +8,7 @@ public class FileService : IFileService
     {
         var uploadPath = Path.Combine(Directory.GetCurrentDirectory(), "Uploads");
         var filePath = Path.Combine(uploadPath, request.File.FileName);
+        var fileId = Guid.NewGuid().ToString();
         Directory.CreateDirectory(uploadPath);
         try
         {

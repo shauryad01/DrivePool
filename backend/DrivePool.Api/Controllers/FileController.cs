@@ -16,7 +16,7 @@ public class FileController : ControllerBase
     [HttpPost]
     public async Task<IActionResult> Upload([FromForm] UploadRequest request, CancellationToken cancellationToken)
     {
-        _fileService.UploadAsync(request, cancellationToken);
+        await _fileService.UploadAsync(request, cancellationToken);
         return Ok(new { message = "Uploaded", request.FileName, request.AccountId });
     }
 }
